@@ -11,7 +11,7 @@ uv = "latest"
 idiomatic_version_file_enable_tools = ["node", "rust", "npm", "swift", "python"]
 color = true
 color_theme = "base16"
-trusted_config_paths = ["/Users/cusco/Desktop/GitHub"]
+trusted_config_paths = ["~/Desktop/GitHub/dotfile/mise"]
 jobs = 4
 # experimental = true
 
